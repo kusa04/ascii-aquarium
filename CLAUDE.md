@@ -29,6 +29,7 @@ Go と golangci-lint のバージョンは `mise.toml` で決めている。
 
 ```
 cmd/ascii-aquarium/  ターミナル版のエントリポイント
+internal/            アプリの中身。fish(魚)、aquarium(水槽)、tui(tcell での描画)
 docs/                アプリ案などのドキュメント
 .claude/skills/      このリポジトリ用の skill(create-pr、code-reviewer)
 .github/workflows/   CI
