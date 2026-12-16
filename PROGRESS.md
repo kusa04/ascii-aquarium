@@ -9,7 +9,7 @@
 - [x] `go mod init`、エントリポイント、Makefile、`.gitignore`
 - [x] 各ディレクトリの `CLAUDE.md` と `PROGRESS.md`
 - [x] ツールのバージョン指定(`mise.toml`)、CI、PR 用の skill(create-pr、code-reviewer)
-- [ ] TUI のライブラリを決める(`bubbletea` または `tcell`)
+- [x] TUI のライブラリを決める → `tcell`(イベントループを自分で書けるため)
 - [ ] パッケージ構成を決める
 
 ## 1. 魚1匹
