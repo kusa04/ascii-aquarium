@@ -10,7 +10,7 @@
 - [x] 各ディレクトリの `CLAUDE.md` と `PROGRESS.md`
 - [x] ツールのバージョン指定(`mise.toml`)、CI、PR 用の skill(create-pr、code-reviewer)
 - [x] TUI のライブラリを決める → `tcell`(イベントループを自分で書けるため)
-- [ ] パッケージ構成を決める
+- [x] パッケージ構成を決める → `internal/` に `fish`・`aquarium`・`tui`(依存は `main → tui → aquarium → fish`)
 
 ## 1. 魚1匹
 
